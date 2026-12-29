@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>HISAB</title>
+  <link rel="stylesheet" href="./css/app.css">
+  <link rel="stylesheet" href="./css/pages/dashboard.css">
+  <link rel="stylesheet" href="./css/pages/sales.css">
+  <link rel="stylesheet" href="./css/pages/purchases.css">
+  <link rel="stylesheet" href="./css/pages/products.css">
+  <link rel="stylesheet" href="./css/pages/parties.css">
+  <link rel="stylesheet" href="./css/pages/expenses.css">
+  <link rel="stylesheet" href="./css/pages/reports.css">
+  <link rel="stylesheet" href="./css/pages/settings.css">
+</head>
+<body>
+  <div id="titlebar" class="titlebar" aria-hidden="true">
+    <div class="titlebar-brand">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#0B6BFF"><path d="M6 7h12l1.2 12.2a1.8 1.8 0 0 1-1.8 1.8H6.6a1.8 1.8 0 0 1-1.8-1.8L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/><path d="m9.2 14.2 2 2 3.8-4"/></svg>
+      <span>HISAB</span>
+    </div>
+  </div>
+
+  <div id="app">
+    <aside id="sidebar" class="sidebar" aria-label="Sidebar"></aside>
+    <main id="main" class="main" tabindex="-1">
+      <div id="page-root" class="page-root"></div>
+    </main>
+  </div>
+
+  <div id="popover-root"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Dependencies & build output
+node_modules/
+release/
+dist/
+out/
+*.log
+npm-debug.log*
+
+# Local test data, databases & environment secrets — never commit these
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.hisab-data/
+test-data/
+tmp/
+e2e-data/
+playwright-report/
+test-results/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
